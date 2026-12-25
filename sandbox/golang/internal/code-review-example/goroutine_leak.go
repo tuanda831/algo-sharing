@@ -20,6 +20,7 @@ func fetchSitePhotos(ctx context.Context, siteIDs []string) []PhotoBatch {
 			out = append(out, b)
 		}
 	}
+	
 	return out
 }
 
